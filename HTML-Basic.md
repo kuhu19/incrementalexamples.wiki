@@ -13,7 +13,6 @@
 * **<body>** specifies the visible content of the document. It has many tags.
 * **HTML Comments** are specified using <!-- -->
 * **HTML headings** are from h1 to h6
-* <p> specifies paragraph and <br> is for line break
 * **Attributes** provide additional info about an element and are specified in the start tag. They come in name-value pair. Quotes are optional but generally recommended
 * **HTML links** are created using anchor tag
     <a href="http://www.google.co.in">Google</a>
