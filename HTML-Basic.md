@@ -16,8 +16,7 @@
 * **Attributes** provide additional info about an element and are specified in the start tag. They come in name-value pair. Quotes are optional but generally recommended
 * **HTML links** are created using anchor tag
 * **HTML Images** are specified using <img> tag
-* **style** attribute is used to specify inline css for tags like "background-color:powderblue;", "font-family:courier" The syntax is as follows:   
-                  <tagname style="property:value;">
+* **style** attribute is used to specify inline css for tags like "background-color:powderblue;", "font-family:courier" 
 * **HTML formatting elements** are bold,strong,italic,em
     
     
