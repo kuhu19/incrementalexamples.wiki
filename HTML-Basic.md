@@ -15,9 +15,7 @@
 * **HTML headings** are from h1 to h6
 * **Attributes** provide additional info about an element and are specified in the start tag. They come in name-value pair. Quotes are optional but generally recommended
 * **HTML links** are created using anchor tag
-    <a href="http://www.google.co.in">Google</a>
 * **HTML Images** are specified using <img> tag
-    <img src="abc.jpg" width="100px" height="100px">
 * **style** attribute is used to specify inline css for tags like "background-color:powderblue;", "font-family:courier" The syntax is as follows:
     <tagname style="property:value;">
 * **HTML formatting elements** are <b>,<strong>,<i>,<em>
